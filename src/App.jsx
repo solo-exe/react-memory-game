@@ -1,4 +1,3 @@
-import React from 'react'
 import GameHeader from './components/GameHeader'
 import Card from './components/Card';
 import WinMessage from './components/WinMessage';

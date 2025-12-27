@@ -4,6 +4,10 @@ A simple and fun memory card matching game built with React and Vite. Test your 
 
 ![Memory Card Game Screenshot](./Screenshot%202025-12-27%20at%208.23.01%E2%80%AFAM.png)
 
+## 🚀 Live Demo
+
+You can play the game live here: [https://react-memory-game-gules-mu.vercel.app/](https://react-memory-game-gules-mu.vercel.app/)
+
 ## ✨ Features
 
 -   **Classic Gameplay**: Flip cards to find all the matching pairs.
