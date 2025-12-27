@@ -2,7 +2,7 @@
 
 A simple and fun memory card matching game built with React and Vite. Test your memory by flipping cards to find matching pairs of fruit emojis!
 
-![Memory Card Game Screenshot](./Screenshot%202025-12-26%20at%2011.50.18%E2%80%AFPM.png)
+![Memory Card Game Screenshot](./Screenshot%202025-12-27%20at%208.23.01%E2%80%AFAM.png)
 
 ## ✨ Features
 
